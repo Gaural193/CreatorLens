@@ -82,5 +82,5 @@ Because internal A/B testing data (like exact completion rates) is highly propri
 
 ---
 
-## 🧠 Why This Project? (A Note to Recruiters)
+## 🧠 Why This Project?
 This project was built to demonstrate a **full-stack approach to data science**. Rather than analyzing a static, pre-cleaned Kaggle dataset, I architected a custom pipeline that simulates the exact challenges faced by Content Analytics teams. It proves an ability not just to write SQL and Python, but to design measurement frameworks, apply causal inference, and—most importantly—use AI to translate numbers into business strategy.
