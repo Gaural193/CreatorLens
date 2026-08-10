@@ -1,0 +1,2 @@
+Causal Effect of Video on Completion Rate: 13.92%
+P-value: 0.0000

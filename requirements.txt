@@ -1,0 +1,9 @@
+feedparser
+pandas
+numpy
+streamlit
+statsmodels
+google-generativeai
+matplotlib
+seaborn
+python-dotenv
